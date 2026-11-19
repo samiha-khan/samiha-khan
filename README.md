@@ -12,5 +12,5 @@ I'm interested in backend engineering, information retrieval, distributed system
 
 ## Connect
 
-📧 skhan202@ucr.edu  
+📧 samihakhan678@gmail.com
 💼 linkedin.com/in/sksamiha
