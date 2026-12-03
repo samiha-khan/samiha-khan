@@ -7,7 +7,9 @@ I work on backend and systems software, and on measuring whether things actually
 ### Tech Stack
 
 **Languages:** Python • C# • C++ • C • Java
+
 **Systems & Backend:** .NET 8 • gRPC • multithreading • FastAPI • PostgreSQL • Docker
+
 **Machine Learning:** PyTorch • computer vision • information retrieval
 
 ### Projects
