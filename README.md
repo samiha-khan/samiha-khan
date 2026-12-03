@@ -23,4 +23,5 @@ Building a reference-based defect inspection project: camera calibration, image 
 ### Connect
 
 📧 [samihakhan678@gmail.com](mailto:samihakhan678@gmail.com)
+
 💼 [linkedin.com/in/sksamiha](https://www.linkedin.com/in/sksamiha)
