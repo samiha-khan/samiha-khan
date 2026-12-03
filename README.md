@@ -21,9 +21,3 @@ I work on backend and systems software, and on measuring whether things actually
 ### Currently
 
 Building a reference-based defect inspection project: camera calibration, image registration and defect segmentation.
-
-### Connect
-
-📧 [samihakhan678@gmail.com](mailto:samihakhan678@gmail.com)
-
-💼 [linkedin.com/in/sksamiha](https://www.linkedin.com/in/sksamiha)
